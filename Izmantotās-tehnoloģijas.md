@@ -1,0 +1,1 @@
+Programmēšanas valodas, rīki utt., kas tika izmantoti projekta veidošanā visos posmos. Apraksts, kam katrs no rīkiem tika pielietots.
