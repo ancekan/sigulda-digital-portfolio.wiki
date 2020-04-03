@@ -1,1 +1,7 @@
-Welcome to the sigulda-digital-portfolio wiki!
+## Projekts "Digitālais ķīmijas kabinets"
+
+### Projekta autors:
+
+### Projekta mērķis:
+
+### Problēmsfēras apraksts:
