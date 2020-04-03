@@ -1,4 +1,4 @@
-* [Par projektu](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Par-projektu)
+* [Par projektu](https://github.com/ancekan/sigulda-digital-portfolio/wiki)
 * [Projekta izveide](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Projekta-izveide)
 * [Projekts "Digitālais ķīmijas kabinets"](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Projekts-%22Digit%C4%81lais-%C4%B7%C4%ABmijas-kabinets%22)
 * [Izmantotās tehnoloģijas](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Izmantot%C4%81s-tehnolo%C4%A3ijas)
