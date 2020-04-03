@@ -1,0 +1,1 @@
+modelis + paskaidrojums, kā tika veikta izpēte un kā un kur tika veidots modelis
