@@ -1,1 +1,0 @@
-Uzraksti, kā projektu būtu iespējams attīstīt nākotnē, lai tam būtu pēc iespējas lielāka pievienotā vērtība.
