@@ -1,0 +1,5 @@
+* [Par projektu](https://github.com/ancekan/sigulda-digital-portfolio/wiki)
+* [DB izveide](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Datu-b%C4%81zes-lo%C4%A3iskais-modelis)
+* [Projekts "Digitālais ķīmijas kabinets"](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Projekts-%22Digit%C4%81lais-%C4%B7%C4%ABmijas-kabinets%22)
+* [Izmantotās tehnoloģijas](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Izmantot%C4%81s-tehnolo%C4%A3ijas)
+* [Projekta attīstība](https://github.com/ancekan/sigulda-digital-portfolio/wiki/Projekta-att%C4%ABst%C4%ABba)
